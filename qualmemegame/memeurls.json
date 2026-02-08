@@ -1,0 +1,53 @@
+{
+    "memes" : [
+        {
+            "id" : "meme1",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770480907/222a4e97f3d941debe0fe69a53b3c85c_aivlvo.jpg"
+        },
+        {
+            "id" : "meme2",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770480859/4612c46003da137b10a080e946b76ab2_hubila.jpg"
+        },
+        {
+            "id" : "meme3",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770480778/217c941f96d0457074411d1896d3625a_xmia5z.jpg"
+        },
+        {
+            "id" : "meme4",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770480752/9c08d5a1bb91c013b98e6ffa887c6b05_vtysi3.jpg"
+        },
+        {
+            "id" : "meme5",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770480709/1a1cfee7445effe651f2248c69facd4b_wypwze.jpg"
+        },
+        {
+            "id" : "meme6",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494477/d24d0cc7b91fff322f20f961ee3e6cf1_bvwvsy.jpg"
+        },
+        {
+            "id" : "meme7",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494469/f721d0ac74ca909a4899b16c39a4d9ed_ea92kd.jpg"
+        },
+        {
+            "id" : "meme8",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494443/77e3702fbfa5e672eb25bf41a92152ea_phrvhc.jpg"
+        },
+        {
+            "id" : "meme9",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494437/e55a453b013ba9866df1770f5d100550_yhdrib.jpg"
+        },
+        {
+            "id" : "meme10",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494288/2298f69122d6231da86c447aa8761fe0_scoakd.jpg"
+        },
+        {
+            "id" : "meme11",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494232/4cb7e85ba8ae07b218a8cf9681abecf3_ybowjl.jpg"
+        },
+        {
+            "id" : "meme12",
+            "url" : "https://res.cloudinary.com/ddzecupb4/image/upload/v1770494198/cde4638e29e2a468f035802924a07504_oltfr7.jpg"
+        }
+
+    ]
+}
